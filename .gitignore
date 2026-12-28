@@ -1,0 +1,19 @@
+# File mentahan video & gambar di root (sudah dikonversi ke WebM/WebP di assets/)
+/*.mp4
+/*.png
+/*.zip
+
+# Folder export desain Stitch
+stitch_personal_website_redesign/
+
+# File PNG mentahan & aset lama yang tidak dipakai di index.html
+assets/fanart1.png
+assets/fanart2.png
+assets/iyashi-art-sky.webp
+assets/iyashi-ktp.webp
+
+# File sistem OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
